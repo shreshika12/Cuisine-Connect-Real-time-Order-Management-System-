@@ -1,0 +1,17 @@
+Group Name:CuisineConnect 
+File Created By:Rohita Pingili
+Skills:SQL, Java, Azure data bricks , Azure data factory, datalake storage, mysql, postgres, html, css, java script, bootstrap.
+Name: Krishna Vishesh Katta 
+Skills: HTML,CSS Javascript,React,Nodejs,Tailwind,sql,Java
+Name: Spandana Naidu Dammireddy
+Skills: C#, JAVA, React Js, React Native, Angular Js, My SQL, HTML, CSS, Azure
+Name : Varsha Reddy Chintala
+Skills :  C#, JAVA, React Js, My SQL, HTML, CSS, Azure, PowerBi, Python
+Name: Vamshi Krishna Timmapuram
+Skills: C, Java, Python, HTML, CSS, Javascript, PHP, My SQL, Pyspark
+Name: Anusha Marella
+Skills: python,spark,SQL,Bigdata,Azure,hive
+Name: Shreshika Veerannagari
+Skills: Python, SQL, CSS, Java, HTML, C, Nodejs
+Name: Nikhil Thoutu
+Skills: Java,SpringBoot,Python,C,C++,HTML,CSS,BootStrap,MySQL,ReactJS
